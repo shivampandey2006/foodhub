@@ -740,6 +740,9 @@ position: relative;
     .footer-container {
         grid-template-columns: repeat(2, 1fr);
     }
+    .mainimg{
+        display: none;
+    }
 }
 
 @media (max-width: 550px) {
